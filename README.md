@@ -173,6 +173,7 @@ Global list of resources for learning English across the web
 
 
 #### <a name='apps'>Apps</a>  
+- [TubeVocab](https://www.tubevocab.com/) - learn English vocabulary from YouTube videos: click any word in the interactive subtitles for translations, pronunciation, and AI flashcards with spaced repetition. UI in 10 languages.
 - [Plague](http://plague.io/)
 - [Chatous](https://chatous.com/#)
 - [Poliglot Mobile](http://polyglotmobile.ru/)
