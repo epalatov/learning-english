@@ -93,6 +93,7 @@ Global list of resources for learning English across the web
 - [EnglishClub - Dictation](https://www.englishclub.com/listening/dictation.htm)
 - [LISTENING & SPEAKING](http://www.rong-chang.com/listen.htm)
 - [TED](http://www.ted.com/)
+- [XO English](https://www.xoenglish.com/corpus/) — Free zero-login audiovisual English corpus (4.94M lines across 29 TV series, 518 movies, 6,523 TED talks, and 1,197 books) with 4-register frequency checks and inline dialogue clips.
 
 
 **Podcasts**
